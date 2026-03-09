@@ -1,0 +1,5 @@
+{
+  "name": "EduSpam Detector",
+  "description": "An AI-powered tool to detect spam in educational contexts such as fake scholarships, courses, and certificates.",
+  "requestFramePermissions": []
+}
